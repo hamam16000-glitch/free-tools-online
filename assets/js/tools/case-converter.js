@@ -35,11 +35,11 @@ function titleCase(){
 let text=getText().toLowerCase();
 
 document.getElementById("result").value =
-text.replace(/(^|[^\p{L}\p{N}])(\p{L})/gu,
+text.replace(/(^|[^\p{L}\p{N}\p{M}])(\p{L})/gu,
 (match, before, letter, offset, input) => {
   if ((before === "'" || before === "’") &&
       offset > 0 &&
-      /[\p{L}\p{N}]/u.test(input[offset - 1])) {
+      /[\p{L}\p{N}\p{M}]/u.test(input[offset - 1])) {
     return match;
   }
   return before + letter.toUpperCase();

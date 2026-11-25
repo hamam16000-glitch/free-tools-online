@@ -162,6 +162,7 @@ Clear
 Words: 0
 
 </h3>
+<p id="sentenceNote" style="font-size:0.85rem;line-height:1.5;color:#475569;margin:8px 0 0">Sentence count is an estimate. Decimals, web addresses and abbreviations such as Mr., Dr. and e.g. are not counted as sentence ends. When an abbreviation like U.S. or p.m. is followed by a capitalised word, the tool guesses from common sentence-starting words, so a few cases can be off by one.</p>
 
 
 
@@ -178,7 +179,7 @@ Words: 0
 
 
 
-<section class="tool-guide"><h2>How Word Counter works</h2><p>Count whitespace-separated words, Unicode code points, sentence fragments and nonempty paragraphs.</p><h3>Steps</h3><p>Paste text and inspect counts before copying the statistics or clearing the field.</p><h3>Example to check</h3><p>Text containing only whitespace produces zero words, zero sentences and zero nonempty paragraphs.</p><h3>Limits and review</h3><p>Punctuation splitting is an estimate, not linguistic sentence detection. Languages without word spaces may need a language-aware counter. Reading time uses 200 words per minute. Combined characters can contain several code points.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
+<section class="tool-guide"><h2>How Word Counter works</h2><p>Count whitespace-separated words, Unicode code points, sentence fragments and nonempty paragraphs.</p><h3>Steps</h3><p>Paste text and inspect counts before copying the statistics or clearing the field.</p><h3>Example to check</h3><p>Text containing only whitespace produces zero words, zero sentences and zero nonempty paragraphs.</p><h3>Limits and review</h3><p>Sentence counting is an estimate, not linguistic sentence detection: a full stop ends a sentence only when followed by a space or the end of the text, and decimals, web addresses, dotted initialisms (e.g., U.S.A.) and common titles (Mr., Dr., Prof.) are skipped. After an abbreviation such as U.S. or p.m. followed by a capitalised word, the tool guesses from common sentence-starting words, so a few cases (for example a name like Plan B. or an unusual sentence opener) can be off by one. Languages without word spaces may need a language-aware counter. Reading time uses 200 words per minute. Combined characters can contain several code points.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
 
 
@@ -202,10 +203,10 @@ Words: 0
   </div>
 </section>
 
-<script src="../assets/js/tools/word-counter.js?v=repair-4"></script>
+<script src="../assets/js/tools/word-counter.js?v=repair-5"></script>
 
 <!-- FTO-EDITORIAL-REPAIR-V1 -->
-<aside class="fto-practice" aria-label="More help"><h2>Practice: check a short brief</h2><p>Try <code>Write one clear sentence. Then another!</code>. This is six whitespace-separated words and two text segments counted as sentences by the tool. Now insert extra spaces: the word count should stay the same. If the text is a list of abbreviations such as <code>Dr. A.</code>, punctuation can create extra sentence fragments; review that estimate before reporting it as a linguistic sentence count.</p><h3>Reading-time interpretation</h3><p>The time displayed by this tool uses an assumed reading pace of 200 words per minute and rounds up to whole minutes. This is a planning estimate, not an accessibility measurement. Technical manuals, unfamiliar terminology and reading disabilities can change actual reading speed substantially.</p><p><strong>Explore further:</strong> <a href="../guides/text-and-data.html">Text and Data Tools: Counts, Encodings and Safe Exports</a> — practical checks, examples and limitations.</p></aside>
+<aside class="fto-practice" aria-label="More help"><h2>Practice: check a short brief</h2><p>Try <code>Write one clear sentence. Then another!</code>. This is six whitespace-separated words and two text segments counted as sentences by the tool. Now insert extra spaces: the word count should stay the same. Decimals such as 3.14 and titles such as Mr. or Dr. are not counted as sentence ends, but after an abbreviation such as U.S. or p.m. the tool can only guess whether a sentence ended, so review the estimate before reporting it as a linguistic sentence count.</p><h3>Reading-time interpretation</h3><p>The time displayed by this tool uses an assumed reading pace of 200 words per minute and rounds up to whole minutes. This is a planning estimate, not an accessibility measurement. Technical manuals, unfamiliar terminology and reading disabilities can change actual reading speed substantially.</p><p><strong>Explore further:</strong> <a href="../guides/text-and-data.html">Text and Data Tools: Counts, Encodings and Safe Exports</a> — practical checks, examples and limitations.</p></aside>
 <footer class="tool-footer"><p>Free Tools Online · Browser-based tools with clear limitations.</p><nav aria-label="Site information" class="quality-footer-nav"><a href="../index.html">Home</a><a href="../guides/">Guides</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../../">Calculator hub</a></nav></footer><script src="../assets/js/fto-preview-inner.js"></script>
 </div></body>
 
