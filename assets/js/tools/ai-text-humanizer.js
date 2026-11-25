@@ -25,7 +25,7 @@ let result=text;
 
 // remove extra spaces
 
-result=result.replace(/\s+/g," ").trim();
+result=result.split(/\r?\n/).map(function(line){return line.replace(/[ \t]+/g," ").trim();}).join("\n").replace(/\n{3,}/g,"\n\n").trim();
 
 
 // improve common words
@@ -68,7 +68,7 @@ result=result.replace(regex,replacements[word]);
 result=result
 .replace(/ ,/g,",")
 .replace(/ \./g,".")
-.replace(/\. +/g,". ");
+.replace(/\.[ \t]+/g,". ");
 
 
 
@@ -117,7 +117,7 @@ let words=result.split(/\s+/).length;
 let minutes=Math.ceil(words/200);
 
 
-showMessage("Rule-based edits applied. Review the wording before use.");
+if(result===text){showMessage("No changes were needed. Your text already matches these rules.");}else{showMessage("Rule-based edits applied. Review the wording before use.");}
 
 
 }
@@ -227,6 +227,7 @@ function showMessage(text){
 let box=document.getElementById("success");
 
 box.innerHTML=text;
+markMessageStyle(box,text);
 
 box.style.display="block";
 
@@ -240,4 +241,10 @@ box.style.display="none";
 
 }
 
-
+function markMessageStyle(box, message) {
+    var isError = /^(Cannot|Enter|Use |Invalid|Select|Please|Choose|Failed|Unable|Error)/i.test(String(message));
+    box.style.background = isError ? '#fef2f2' : '';
+    box.style.color = isError ? '#b91c1c' : '';
+    box.style.borderColor = isError ? '#fca5a5' : '';
+    box.setAttribute('role', isError ? 'alert' : 'status');
+}

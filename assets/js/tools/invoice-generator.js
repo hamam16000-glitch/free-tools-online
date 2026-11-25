@@ -12,6 +12,11 @@ function num(value){
     return Number.isFinite(n) ? n : 0;
 }
 
+function rateMoney(value){
+    var text=Number(value).toFixed(4).replace(/(\.\d\d\d?)0+$/,'$1').replace(/(\.\d\d)0$/,'$1');
+    return val("currency") + text;
+}
+
 function money(value){
     return val("currency") + Number(value).toFixed(2);
 }
@@ -59,7 +64,7 @@ function addItem(data={}){
 
             <div>
                 <label>Rate</label>
-                <input class="item-rate" type="number" min="0" step="0.01" value="${data.rate ?? 0}" oninput="updatePreview()">
+                <input class="item-rate" type="number" min="0" step="any" value="${data.rate ?? 0}" oninput="updatePreview()">
             </div>
 
             <div>
@@ -150,7 +155,7 @@ function updatePreview(){
 
         const tr=document.createElement("tr");
 
-        [description,quantity,money(rate),money(amount)]
+        [description,quantity,rateMoney(rate),money(amount)]
         .forEach(text=>{
             const td=document.createElement("td");
             td.textContent=text;
@@ -246,7 +251,7 @@ async function downloadPDF(){
 try{updatePreview();showStatus('Creating PDF…');const pdf=new jspdf.jsPDF({unit:'pt',format:'a4'});await FTOSafety.pdfFonts(pdf);let y=50;const add=(text,size=11,bold=false)=>{text=String(text||'');if(!text.trim())return;if(bold&&y>740){pdf.addPage();y=50;}pdf.setFont('FTOSans',bold?'bold':'normal');pdf.setFontSize(size);for(const line of pdf.splitTextToSize(text,495)){if(y>785){pdf.addPage();y=50;}const rtl=/[\u0600-\u06ff]/.test(line);pdf.text(line,rtl?545:50,y,{align:rtl?'right':'left'});y+=size*1.4;}y+=6;};
 add(val('businessName')||'Business',20,true);add(val('businessDetails'));if(logoData){try{const p=pdf.getImageProperties(logoData),w=60,h=Math.min(60,w*p.height/p.width);if(y+h>780){pdf.addPage();y=50;}pdf.addImage(logoData,undefined,50,y,w,h);y+=h+12;}catch(e){throw Error('Logo cannot be included. Remove it or choose a PNG/JPEG image.');}}
 add('INVOICE '+(val('invoiceNumber')||''),16,true);add('Invoice date: '+formatDate(val('invoiceDate'))+'    Due date: '+formatDate(val('dueDate')));add('Bill to: '+(val('clientName')||'Client'),12,true);add(val('clientDetails'));
-const rows=[...document.querySelectorAll('#itemsList .item-card')].map(card=>{const qty=Math.max(0,num(card.querySelector('.item-qty').value)),rate=Math.max(0,num(card.querySelector('.item-rate').value)),amount=Math.round(qty*rate*100)/100;if(!Number.isFinite(amount))throw Error('An item amount is too large.');return[card.querySelector('.item-desc').value.trim()||'Item',String(qty),money(rate),money(amount)];});if(rows.length>1000)throw Error('Use up to 1,000 invoice items.');
+const rows=[...document.querySelectorAll('#itemsList .item-card')].map(card=>{const qty=Math.max(0,num(card.querySelector('.item-qty').value)),rate=Math.max(0,num(card.querySelector('.item-rate').value)),amount=Math.round(qty*rate*100)/100;if(!Number.isFinite(amount))throw Error('An item amount is too large.');return[card.querySelector('.item-desc').value.trim()||'Item',String(qty),rateMoney(rate),money(amount)];});if(rows.length>1000)throw Error('Use up to 1,000 invoice items.');
 pdf.autoTable({startY:y,head:[['Description','Quantity','Rate','Amount']],body:rows.length?rows:[['Item','1',money(0),money(0)]],styles:{font:'FTOSans',fontSize:10,overflow:'linebreak',cellPadding:6},headStyles:{fontStyle:'bold',fillColor:[30,64,175]},margin:{left:50,right:50,top:50,bottom:50},columnStyles:{1:{halign:'right'},2:{halign:'right'},3:{halign:'right'}}});y=pdf.lastAutoTable.finalY+24;
 for(const [label,id]of [['Subtotal','pSubtotal'],[document.getElementById('pDiscountLabel').textContent,'pDiscount'],[document.getElementById('pTaxLabel').textContent,'pTax'],['Total','pTotal']])add(label+': '+document.getElementById(id).textContent,12,id==='pTotal');add('Method: discount before tax. Check applicable invoice and tax requirements.',9);add(val('notes'));FTOSafety.downloadBlob(pdf.output('blob'),FTOSafety.fileName(val('invoiceNumber'),'invoice','.pdf'));showStatus('PDF download requested. Review totals and page breaks.');}catch(e){showStatus('Cannot create PDF: '+e.message);}
 }

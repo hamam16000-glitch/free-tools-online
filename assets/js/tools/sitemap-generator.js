@@ -50,6 +50,12 @@ function generateSitemap() {
 
     try {
 
+        if (!/^https?:\/\//i.test(baseText)) {
+            throw new Error(
+                "Enter the full website address starting with https:// (for example https://example.com)."
+            );
+        }
+
         const base = new URL(baseText);
 
         if (
@@ -96,7 +102,15 @@ function generateSitemap() {
                 );
             }
 
-            const url = new URL(page, base.href);
+            let url;
+
+            try {
+                url = new URL(page, base.href);
+            } catch (parseError) {
+                throw new Error(
+                    "Cannot read this page address: " + page
+                );
+            }
 
             if (
                 !["http:", "https:"].includes(url.protocol) ||
@@ -262,6 +276,7 @@ function showMessage(text) {
     const box = document.getElementById("success");
 
     box.textContent = text;
+    markMessageStyle(box, text);
     box.style.display = "block";
 
     clearTimeout(window.sitemapMessageTimer);
@@ -269,4 +284,12 @@ function showMessage(text) {
     window.sitemapMessageTimer = setTimeout(() => {
         box.style.display = "none";
     }, 3000);
+}
+
+function markMessageStyle(box, message) {
+    var isError = /^(Cannot|Enter|Use |Invalid|Select|Please|Choose|Failed|Unable|Error)/i.test(String(message));
+    box.style.background = isError ? '#fef2f2' : '';
+    box.style.color = isError ? '#b91c1c' : '';
+    box.style.borderColor = isError ? '#fca5a5' : '';
+    box.setAttribute('role', isError ? 'alert' : 'status');
 }

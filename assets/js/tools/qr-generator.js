@@ -8,6 +8,7 @@ function showMessage(message) {
     const box = document.getElementById('success');
 
     box.textContent = String(message);
+    markMessageStyle(box, message);
     box.style.display = 'block';
 
     clearTimeout(window.qrMessageTimer);
@@ -175,7 +176,13 @@ async function generateQR() {
         let data = '';
 
         if (type === 'url') {
-            const url = new URL(getValue('mainInput'));
+            let url;
+
+            try {
+                url = new URL(getValue('mainInput'));
+            } catch (parseError) {
+                throw Error('Enter the full website address starting with https:// (for example https://example.com).');
+            }
 
             if (
                 !['http:', 'https:'].includes(url.protocol) ||
@@ -454,7 +461,7 @@ async function generateQR() {
 
         showMessage(
             'Cannot generate QR: ' +
-            (error.message || 'Unknown error.')
+            (error.message || 'The content is too long for this QR code at the chosen error correction level. Shorten it or choose a lower correction level.')
         );
     }
 }
@@ -551,3 +558,11 @@ function invalidateOnEdit(event) {
 
 document.addEventListener('input', invalidateOnEdit);
 document.addEventListener('change', invalidateOnEdit);
+
+function markMessageStyle(box, message) {
+    var isError = /^(Cannot|Enter|Use |Invalid|Select|Please|Choose|Failed|Unable|Error)/i.test(String(message));
+    box.style.background = isError ? '#fef2f2' : '';
+    box.style.color = isError ? '#b91c1c' : '';
+    box.style.borderColor = isError ? '#fca5a5' : '';
+    box.setAttribute('role', isError ? 'alert' : 'status');
+}
