@@ -153,7 +153,7 @@ Copied successfully.
   </div>
 </section>
 
-<script src="../assets/js/tools/url-encoder-decoder.js?v=repair-4"></script>
+<script src="../assets/js/tools/url-encoder-decoder.js?v=repair-4"></script><script src="../assets/js/tools/fto-dev-plus.js?v=b30"></script>
 
 <!-- FTO-EDITORIAL-REPAIR-V1 -->
 <aside class="fto-practice" aria-label="More help"><h2>Practical guide: encoding the right part of a URL</h2><h3>Encode values, not whole links</h3><p>Use Encode URL for one piece, such as a search term or a parameter value. If you encode a whole address, the slashes and colons are encoded too and the link will stop working. Build the link first, with the encoded value inside it.</p><h3>Example</h3><p>The text a &amp; b becomes a%20%26%20b. Without that encoding, the ampersand would be read as the start of a new parameter. Arabic words become UTF-8 percent sequences such as %D9%85. Decoding reverses the process.</p><h3>When decoding fails</h3><p>A percent sign must be followed by two hexadecimal characters, otherwise the text is rejected as malformed. A plus sign is not turned into a space by this tool, so a form-style query string may need that replaced by hand.</p><p><strong>Explore further:</strong> <a href="../guides/text-and-data.html">Text and Data Tools: Counts, Encodings and Safe Exports</a> — practical checks, examples and limitations.</p></aside>
