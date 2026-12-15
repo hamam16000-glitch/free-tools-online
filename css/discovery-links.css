@@ -166,3 +166,27 @@
         grid-column: auto;
     }
 }
+
+/* Author byline on tool pages (batch 2) */
+.tool-byline{
+    margin:8px 0 18px;
+    font-size:14px;
+    line-height:1.6;
+    color:#64748b;
+}
+.tool-byline a{
+    display:inline;
+    margin:0;
+    padding:0;
+    background:none;
+    border-radius:0;
+    box-shadow:none;
+    font-size:inherit;
+    font-weight:600;
+    color:#2563eb;
+    text-decoration:underline;
+}
+.tool-byline a:hover{
+    transform:none;
+    box-shadow:none;
+}
