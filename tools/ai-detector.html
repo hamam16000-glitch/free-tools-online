@@ -357,6 +357,29 @@ authorship probability or evidence of misconduct.
 <p>Text analysis takes place locally in your browser. Your pasted text is not submitted to an external text-analysis or AI API.</p>
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>What this page measures, and what it cannot</h2>
+<p>The analyzer counts things about a text. It does not decide who wrote it, and the page states that plainly.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Measure</th><th>How it is worked out</th><th>What it does not tell you</th></tr></thead>
+<tbody>
+<tr><td>Vocabulary diversity</td><td>Distinct words divided by total words</td><td>Nothing about authorship</td></tr>
+<tr><td>Repeated words</td><td>Words used more than once</td><td>Nothing about who wrote them</td></tr>
+<tr><td>Average sentence length</td><td>Words divided by estimated sentences</td><td>That sentence boundaries are estimated from punctuation</td></tr>
+<tr><td>Character and word counts</td><td>Direct counts over the text</td><td>Nothing beyond the text in front of you</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 100-word paragraph with 70 different words has a diversity of 70%. Two writers can land on the same figure, and one writer can land on different figures on different days, so the number describes the text and not the person. OpenAI withdrew its own AI-text classifier in July 2023 after reporting that it caught 26% of AI-written text and mislabelled 9% of human-written text, and a 2023 paper shows detectors can be evaded by paraphrasing. A count of repeated words is not evidence in either direction.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/">OpenAI: New AI classifier for indicating AI-written text</a> &mdash; OpenAI reported that its own classifier caught 26% of AI-written text and labelled 9% of human-written text as AI-written, and withdrew the tool in July 2023.</li>
+<li><a href="https://arxiv.org/abs/2303.11156">Sadasivan et al., Can AI-Generated Text be Reliably Detected? (2023)</a> &mdash; detection schemes can be evaded by recursive paraphrasing, so a detector verdict is not evidence of authorship.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>

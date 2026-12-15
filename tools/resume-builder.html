@@ -535,6 +535,29 @@ button{
 
 <section class="tool-guide"><h2>How Resume Builder works</h2><p>Create a resume preview and downloadable PDF from the work, education and skills you enter.</p><h3>Steps</h3><p>Choose a template, fill sections, add experience and education entries, then review the full preview before exporting.</p><h3>Example to check</h3><p>Empty sections are omitted from the exported PDF, while entered job descriptions appear as plain text.</p><h3>Limits and review</h3><p>Content is not verified or automatically tailored to a job. PDF export uses selectable text with embedded fonts and a simple paginated layout; it can differ from the on-screen template. Check page breaks and text size before applying.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the exported PDF contains</h2>
+<p>The preview and the export are two renderings of the same entries, and they are not identical.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Part</th><th>In the export</th></tr></thead>
+<tbody>
+<tr><td>Sections with entries</td><td>Included</td></tr>
+<tr><td>Empty sections</td><td>Omitted</td></tr>
+<tr><td>Job descriptions</td><td>Plain text</td></tr>
+<tr><td>Fonts</td><td>Embedded in the PDF</td></tr>
+<tr><td>Layout</td><td>A simple paginated layout that can differ from the preview</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>An entry that fills three lines on screen can push a section onto the next page in the PDF, because the export paginates to the page size rather than to the window. Check the page breaks and the text size on the exported file before you send it, and read the plain-text descriptions once more: nothing here verifies or tailors your content.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; embedded fonts and page layout are properties of the PDF, which is why an export can differ from a screen preview.</li>
+</ul>
+</section>
+
+
+
 
 
 

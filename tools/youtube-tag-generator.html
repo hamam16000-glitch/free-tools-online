@@ -258,6 +258,29 @@ Clear
 
 <section class="tool-guide"><h2>How YouTube Tag Suggestions works</h2><p>Build Unicode tag suggestions from your title and keywords within a 500-character metadata budget.</p><h3>Steps</h3><p>Enter a relevant title and keywords, generate, then remove suggestions that do not describe the video.</p><h3>Example to check</h3><p>Arabic topic words are kept. The 500-character counter includes the comma-and-space separators shown in the output.</p><h3>Limits and review</h3><p>The generator does not query search volume, competition or current YouTube trends. Tags alone cannot guarantee rankings or views. Review the visible budget and relevance before pasting into your video's metadata.</p><h3>Where your data goes</h3><p>Tag suggestions are generated locally in your browser. Your video title, keywords and selected category are not uploaded to an external tag-generation service by this tool.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the tag suggestions are built from</h2>
+<p>Tags are metadata. The generator combines your title and keywords, then counts the characters against the budget YouTube gives a video.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Part</th><th>Behaviour on this page</th></tr></thead>
+<tbody>
+<tr><td>Source words</td><td>Your title and your keywords</td></tr>
+<tr><td>Output</td><td>Unicode tags, Arabic included</td></tr>
+<tr><td>Budget</td><td>500 characters, counting the comma and space between tags</td></tr>
+<tr><td>Not done</td><td>No search volume, competition or trend lookup</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Fifteen tags of 25 characters, with a comma and a space between them, come to 375 + 28 = 403 characters, which fits inside 500. Tags describe a video and do not decide whether it ranks, and the counter cannot tell you which of the fifteen is worth keeping.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://support.google.com/youtube/answer/146402">YouTube Help: add tags to your video</a> &mdash; tags are metadata that describe a video; they do not decide whether it ranks.</li>
+<li><a href="https://developers.google.com/youtube/v3/docs/videos">YouTube Data API: videos resource</a> &mdash; the snippet.tags field is where a video's tags live.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>

@@ -232,6 +232,29 @@ Calculate your exact age in years, months and days.
 <p>Your birth date is processed locally in your browser. The calculator does not send or store your birth date on an external server.</p>
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>How the calendar arithmetic works</h2>
+<p>The result counts completed months and the days left over, and it adjusts month ends instead of assuming every month has the same length.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Rule</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td>Completed years, months and days</td><td>Counted from the birth date to today</td></tr>
+<tr><td>Short months</td><td>An anniversary past the end of a month moves to that month’s last day</td></tr>
+<tr><td>31 January</td><td>Reaches one month on 28 February in a non-leap year</td></tr>
+<tr><td>29 February</td><td>Marked on 28 February in non-leap years</td></tr>
+<tr><td>Supported range</td><td>Birth years from 1900 to the current year</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Someone born on 31 January reaches one completed month on 28 February in a non-leap year, not on 3 March. Leap years follow the Gregorian rule: every year divisible by 4, except centuries that are not divisible by 400, which is why 2000 was a leap year and 1900 was not. The result is a calendar count, not a medical or legal determination.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://aa.usno.navy.mil/faq/leap_years">US Naval Observatory: leap years</a> &mdash; the Gregorian rule: divisible by 4, except centuries not divisible by 400.</li>
+</ul>
+</section>
+
+
+
 
 </div>
 

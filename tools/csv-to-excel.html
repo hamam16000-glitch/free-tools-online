@@ -206,6 +206,30 @@ File downloaded successfully.
 
 <section class="tool-guide"><h2>How CSV to Excel Converter works</h2><p>Create a real XLSX workbook from CSV fields kept as literal text.</p><h3>Steps</h3><p>Choose a CSV file up to 25 MB, convert it, then download the XLSX result.</p><h3>Example to check</h3><p>A value such as 00123 stays 00123, and =2+2 stays text rather than becoming an Excel formula.</p><h3>Limits and review</h3><p>Automatic numeric and date conversion is intentionally avoided. CSV dialects and text encoding vary; inspect separators, non-English text and row counts in the result. Formula execution is not added by the converter.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the converter deliberately does not do</h2>
+<p>Every field is written as text. That is a decision rather than a limitation, and it is the reason 00123 survives the trip.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>In the CSV</th><th>In the XLSX</th></tr></thead>
+<tbody>
+<tr><td>00123</td><td>Stays 00123, as text</td></tr>
+<tr><td>=2+2</td><td>Stays text and is not executed</td></tr>
+<tr><td>A date such as 2026-01-02</td><td>Stays text, not a date value</td></tr>
+<tr><td>A column of numbers</td><td>Stays text, so it needs a convert-to-number step before you sum it</td></tr>
+<tr><td>Non-English text</td><td>Depends on the file encoding: check it in the result</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A file of 1,000 rows converts in one pass, but a column of numbers arrives as text: select the column and use the spreadsheet’s convert-to-number step before you sum it. A cell that starts with = is not run, which is what stops a CSV from executing a formula inside your workbook. The page accepts files up to 25 MB.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.rfc-editor.org/rfc/rfc4180">RFC 4180</a> &mdash; the CSV format: comma-separated fields, quoted fields and line breaks.</li>
+<li><a href="https://ecma-international.org/publications-and-standards/standards/ecma-376/">ECMA-376 (Office Open XML)</a> &mdash; the standard an .xlsx workbook follows.</li>
+</ul>
+</section>
+
+
+
 
 </div>
 

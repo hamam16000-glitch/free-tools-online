@@ -292,6 +292,29 @@ Clear
 
 <section class="tool-guide"><h2>How Text Cleanup and Simple Rewrites works</h2><p>Apply a fixed English phrase list, whitespace cleanup and optional capitalization changes.</p><h3>Steps</h3><p>Paste your text, choose a level, apply edits and compare the original with the result.</p><h3>Example to check</h3><p>The phrase 'in order to' becomes 'to'; a standalone 'but' can become 'however' at the strongest level. 'Butterfly' stays intact.</p><h3>Limits and review</h3><p>This is a rule-based editor. It does not understand meaning, verify facts or make text undetectable. Read each replacement for grammar and tone before using it.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the rule list changes, and what it cannot</h2>
+<p>This is a find-and-replace editor with a fixed English phrase list. It does not understand the sentence it is editing.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Change</th><th>What happens here</th><th>What it cannot do</th></tr></thead>
+<tbody>
+<tr><td>Phrase replacements</td><td>A fixed list: in order to becomes to</td><td>Understand whether the sentence still reads well</td></tr>
+<tr><td>Stronger level</td><td>A standalone but can become however</td><td>Guarantee a tone, or a style that suits the context</td></tr>
+<tr><td>Capitalisation</td><td>Optional changes at the start of sentences</td><td>Repair a sentence that was broken already</td></tr>
+<tr><td>Whitespace cleanup</td><td>Collapses repeated spaces</td><td>Change what the text says</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>In order to becomes to, a standalone but can become however at the strongest level, and Butterfly is left intact because the match is on whole words. Read every replacement before you use it: the list has no idea whether the result is grammatical, and no rewrite makes text undetectable, because detectors are unreliable in both directions. A 2023 paper shows they can be beaten by paraphrasing, and OpenAI withdrew its own classifier.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://arxiv.org/abs/2303.11156">Sadasivan et al., Can AI-Generated Text be Reliably Detected? (2023)</a> &mdash; detection schemes can be evaded by recursive paraphrasing, so a detector verdict is not evidence of authorship.</li>
+<li><a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/">OpenAI: New AI classifier for indicating AI-written text</a> &mdash; OpenAI reported that its own classifier caught 26% of AI-written text and labelled 9% of human-written text as AI-written, and withdrew the tool in July 2023.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>
