@@ -1,0 +1,376 @@
+/* Card grid and page shell copied from the homepage inline block, so the category hubs
+   share the homepage look. Values are unchanged; only the hub-copy wrapper is new. */
+/* Homepage isolation */
+body{
+    padding:0 !important;
+    margin:0 !important;
+    background:#f6f8fc !important;
+    color:#172033;
+}
+
+/* Hero */
+body > header{
+    position:relative;
+    overflow:hidden;
+    padding:76px 24px 68px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(59,130,246,.13), transparent 28%),
+        radial-gradient(circle at 85% 15%, rgba(99,102,241,.10), transparent 28%),
+        linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);
+    border-bottom:1px solid #e7ecf3;
+}
+
+body > header::before{
+    content:"48 FREE ONLINE TOOLS";
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:7px 13px;
+    margin-bottom:18px;
+    border:1px solid #dbeafe;
+    border-radius:999px;
+    background:#eff6ff;
+    color:#2563eb;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.08em;
+}
+
+body > header h1{
+    margin:0 auto 16px;
+    max-width:800px;
+    font-size:clamp(38px,6vw,62px);
+    line-height:1.05;
+    letter-spacing:-1.8px;
+    color:#0f172a;
+}
+
+body > header p{
+    max-width:680px;
+    margin:0 auto;
+    font-size:18px;
+    line-height:1.7;
+    color:#64748b;
+}
+
+/* Main */
+body > .container{
+    max-width:1180px;
+    margin:0 auto;
+    padding:50px 24px 30px;
+}
+
+/* Turn existing markup into section grids */
+body > .container{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    align-items:stretch;
+}
+
+/* Section titles span entire grid */
+body > .container > h2{
+    grid-column:1 / -1;
+    margin:38px 0 4px;
+    padding-top:10px;
+    font-size:27px;
+    line-height:1.2;
+    letter-spacing:-.5px;
+    color:#0f172a;
+}
+
+body > .container > h2:first-child{
+    margin-top:0;
+}
+
+/* Tool cards */
+body > .container > .tool-card{
+    margin:0;
+    min-width:0;
+    height:100%;
+}
+
+body > .container > .tool-card > a{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    height:100%;
+    min-height:158px;
+    margin:0;
+    padding:23px;
+    overflow:hidden;
+    background:#fff;
+    border:1px solid #e7ecf3;
+    border-radius:16px;
+    box-shadow:0 4px 14px rgba(15,23,42,.045);
+    color:inherit;
+    text-decoration:none;
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease;
+}
+
+body > .container > .tool-card > a::after{
+    content:"→";
+    position:absolute;
+    right:20px;
+    bottom:17px;
+    width:30px;
+    height:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:9px;
+    background:#f1f5f9;
+    color:#2563eb;
+    font-size:17px;
+    font-weight:700;
+    transition:.2s ease;
+}
+
+body > .container > .tool-card > a:hover{
+    transform:translateY(-4px);
+    border-color:#bfdbfe;
+    box-shadow:0 14px 30px rgba(15,23,42,.09);
+}
+
+body > .container > .tool-card > a:hover::after{
+    background:#2563eb;
+    color:#fff;
+}
+
+body > .container > .tool-card h3{
+    margin:0 40px 9px 0;
+    color:#172033;
+    font-size:18px;
+    line-height:1.35;
+    font-weight:750;
+}
+
+body > .container > .tool-card p{
+    margin:0;
+    padding:0 32px 28px 0;
+    color:#64748b;
+    font-size:14px;
+    line-height:1.65;
+    font-weight:400;
+}
+
+/* Footer */
+body > footer{
+    margin-top:45px;
+    padding:34px 20px;
+    background:#fff;
+    border-top:1px solid #e7ecf3;
+    color:#64748b;
+}
+
+body > footer a{
+    display:inline-block;
+    width:auto;
+    margin:3px 5px;
+    padding:8px 13px;
+    background:transparent;
+    border-radius:8px;
+    box-shadow:none;
+    color:#475569;
+    font-size:14px;
+    font-weight:600;
+}
+
+body > footer a:hover{
+    transform:none;
+    background:#f1f5f9;
+    box-shadow:none;
+    color:#2563eb;
+}
+
+/* Tablet */
+@media(max-width:900px){
+    body > .container{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.tool-search-box input{
+
+padding:14px 16px;
+font-size:16px;
+border-radius:12px;
+
+}
+    body > header{
+        padding:54px 20px 48px;
+    }
+
+    body > header::before{
+        font-size:10px;
+    }
+
+    body > header h1{
+        font-size:40px;
+        letter-spacing:-1px;
+    }
+
+    body > header p{
+        font-size:16px;
+    }
+
+    body > .container{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:13px;
+        padding:32px 16px 20px;
+    }
+
+    body > .container > h2{
+        margin:31px 0 3px;
+        padding-top:0;
+        font-size:23px;
+    }
+
+    body > .container > .tool-card > a{
+        min-height:132px;
+        padding:20px;
+        border-radius:14px;
+    }
+
+    body > .container > .tool-card h3{
+        font-size:17px;
+    }
+
+    body > .container > .tool-card p{
+        font-size:14px;
+        padding-bottom:23px;
+    }
+}
+
+
+
+.hero-trust{
+
+margin-top:18px;
+font-size:14px;
+font-weight:600;
+color:#64748b;
+letter-spacing:.02em;
+
+}
+
+
+.tool-search-box{
+
+max-width:700px;
+margin:25px auto 35px;
+}
+
+.tool-search-box input{
+
+width:100%;
+padding:16px 20px;
+font-size:18px;
+border:1px solid #ddd;
+border-radius:14px;
+box-sizing:border-box;
+outline:none;
+transition:.3s;
+
+}
+
+.tool-search-box input:focus{
+
+border-color:#2563eb;
+box-shadow:0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+.tool-card.hidden{
+
+display:none;
+
+}
+
+.no-results{
+
+display:none;
+text-align:center;
+padding:25px;
+font-size:18px;
+color:#666;
+
+}
+
+/* Hub pages: readable measure for the intro and the prose below the card grid */
+.hub-copy{
+    max-width:780px;
+    margin:0 auto;
+    padding:26px 24px 6px;
+    color:#172033;
+}
+.hub-copy h1{
+    margin:0 0 10px;
+    font-size:34px;
+    line-height:1.2;
+    letter-spacing:-.6px;
+}
+.hub-copy .hub-lead{
+    margin:0;
+    color:#475569;
+    font-size:17px;
+    line-height:1.65;
+}
+.hub-copy h2{
+    margin:30px 0 8px;
+    font-size:23px;
+    line-height:1.3;
+    color:#0f172a;
+}
+.hub-copy p{
+    margin:0 0 10px;
+    font-size:15.5px;
+    line-height:1.7;
+    color:#334155;
+}
+.hub-copy ul{
+    margin:0 0 12px;
+    padding-inline-start:20px;
+}
+.hub-copy li{
+    margin-bottom:6px;
+    font-size:15.5px;
+    line-height:1.7;
+    color:#334155;
+}
+.hub-copy a{
+    display:inline;
+    background:none;
+    padding:0;
+    margin:0;
+    border-radius:0;
+    box-shadow:none;
+    font-size:inherit;
+    font-weight:inherit;
+    color:#1d4ed8;
+    text-decoration:underline;
+}
+.hub-copy a:hover{
+    transform:none;
+    box-shadow:none;
+}
+.hub-copy ul{
+    list-style:disc;
+    padding-inline-start:22px;
+}
+
+@media (max-width:760px){
+    .hub-copy{ padding:20px 16px 4px; }
+    .hub-copy h1{ font-size:27px; }
+    .hub-copy .hub-lead{ font-size:16px; }
+    .hub-copy h2{ font-size:20px; }
+    .hub-copy p, .hub-copy li{ font-size:15px; }
+}
