@@ -307,6 +307,29 @@ Clear
 
 <section class="tool-guide"><h2>How Local QR Code Generator works</h2><p>Generate UTF-8 QR images locally for URLs, text, WiFi, email, phone or contact details.</p><h3>Steps</h3><p>Choose a content type, fill the required fields, choose a dark foreground on a light background, generate and scan-test the PNG.</p><h3>Example to check</h3><p>Arabic text and emoji are encoded as UTF-8. WiFi reserved characters are escaped before encoding.</p><h3>Limits and review</h3><p>Long content needs more modules and a larger image. A logo can reduce scan reliability even with high correction. The QR payload, including WiFi passwords, stays in your browser and is visible to anyone who scans the image.</p><h3>Where your data goes</h3><p>QR generation happens locally in your browser. The text, website addresses, Wi-Fi credentials and selected logo are not uploaded by this tool. The QR library runs locally. Anyone who scans your generated QR code can read its encoded content.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>Sizes and error correction</h2>
+<p>A QR code is a grid of modules. The version decides how many modules there are, and the correction level decides how many of them can be damaged before the code stops decoding.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Correction level</th><th>What it costs</th><th>Where it holds up</th></tr></thead>
+<tbody>
+<tr><td>Low</td><td>Fewest extra modules, smallest code</td><td>A clean screen or a fresh print</td></tr>
+<tr><td>Medium</td><td>More modules for the same text</td><td>General print</td></tr>
+<tr><td>High</td><td>More again</td><td>Small print, or a surface that gets handled</td></tr>
+<tr><td>Highest</td><td>The most modules</td><td>Labels and packaging that wear</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>The same link at 300 x 300 px and at 800 x 800 px carries the same data; the difference is how large each module is printed. A code that has to survive a scuff needs a higher correction level, which makes the grid denser for the same text.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.qrcode.com/en/about/">DENSO WAVE: what a QR Code is</a> &mdash; QR codes carry error correction and come in 40 versions, which set how much data fits.</li>
+<li><a href="https://www.qrcode.com/en/codes/">DENSO WAVE: types of QR Code</a> &mdash; the code is the same symbol whatever it encodes, which is why a URL, a phone number and a WiFi string all fit the same generator.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>

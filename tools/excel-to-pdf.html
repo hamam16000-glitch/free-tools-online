@@ -352,6 +352,29 @@ Your Excel file is processed locally in your browser and is not uploaded to our 
 
 <section class="tool-guide"><h2>How Excel to PDF Converter works</h2><p>Render worksheet cell values as a paginated PDF table with selectable sheets, page size and orientation.</p><h3>Steps</h3><p>Choose an XLSX or XLS file, select sheets, adjust page settings and convert before downloading.</p><h3>Example to check</h3><p>A worksheet with an ID column and an amount column becomes a table; wide tables may continue across pages.</p><h3>Limits and review</h3><p>Charts, macros, formulas recalculation and original Excel print layout are not reproduced. Cached or stored cell values are used. Latin and Arabic font coverage is included; unsupported font glyphs may still need another converter.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the PDF does with a worksheet</h2>
+<p>The worksheet is drawn as a table on the page. Long sheets continue onto more pages, and the four settings decide where a page ends.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+<tbody>
+<tr><td>Worksheets</td><td>All sheets, or one</td></tr>
+<tr><td>Page size</td><td>A4 or US Letter</td></tr>
+<tr><td>Orientation</td><td>Landscape fits more columns; portrait fits more rows</td></tr>
+<tr><td>Font size</td><td>Small, medium or large, which changes rows per page</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 40-row sheet with many columns fits fewer rows on A4 landscape than on portrait, so the same sheet can produce a different page count. Check the last page for a row cut in half before you send the file.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://ecma-international.org/publications-and-standards/standards/ecma-376/">ECMA-376 (Office Open XML)</a> &mdash; the standard a .docx document and an .xlsx workbook follow.</li>
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; page size is written in points at 1/72 inch, which is why A4 and Letter differ by a few points (8.3.2.3).</li>
+</ul>
+</section>
+
+
+
 
 
 

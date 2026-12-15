@@ -636,6 +636,30 @@ Your image is processed locally in your browser and is never uploaded to our ser
 
 <section class="tool-guide"><h2>How Image Cropper works</h2><p>Export a selected rectangle from a PNG, JPEG or WebP image using pixel coordinates or an aspect-ratio preset.</p><h3>Steps</h3><p>Load an image, position the crop or edit coordinates, choose the output format and create a new result.</p><h3>Example to check</h3><p>Selecting x=0, y=0, width=40 and height=20 exports the upper-left 40 by 20 pixels.</p><h3>Limits and review</h3><p>Cropping removes content outside the rectangle. It does not increase image detail. Changing crop or output settings requires creating a new result before download. JPEG uses an opaque background.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>Aspect ratios and the pixel box</h2>
+<p>A crop keeps a rectangle and discards the rest. A ratio preset constrains the rectangle; the source pixels decide how much of the picture survives.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Ratio</th><th>Shape</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Free</td><td>Any</td><td>One-off crops</td></tr>
+<tr><td>1:1</td><td>Square</td><td>Profile pictures, thumbnails</td></tr>
+<tr><td>4:3</td><td>Landscape</td><td>Photographs, slides</td></tr>
+<tr><td>3:2</td><td>Landscape</td><td>Camera output</td></tr>
+<tr><td>16:9</td><td>Wide</td><td>Video stills, cover images</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 3000 x 2000 photo cropped to 1:1 keeps a 2000 x 2000 square, and the extra width is discarded rather than squeezed. If the subject sits off-centre, move the box before you export, because a crop cannot be undone from the output file.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.w3.org/TR/png-3/">W3C PNG specification</a> &mdash; PNG is stored losslessly and can carry an alpha channel, which is what a transparent background depends on.</li>
+<li><a href="https://developers.google.com/speed/webp">WebP documentation</a> &mdash; WebP supports lossy and lossless compression, and transparency.</li>
+</ul>
+</section>
+
+
+
 
 
 

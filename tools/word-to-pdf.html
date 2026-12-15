@@ -191,6 +191,30 @@ PDF downloaded successfully.
 
 <section class="tool-guide"><h2>How DOCX Text to PDF works</h2><p>Extract DOCX text and create a paginated PDF with embedded Latin and Arabic font coverage.</p><h3>Steps</h3><p>Choose a DOCX file up to 25 MB, convert the text and inspect the PDF before sharing.</p><h3>Example to check</h3><p>A document containing 'café' and Arabic text can be exported without relying on the PDF standard Helvetica font.</p><h3>Limits and review</h3><p>DOC files are not supported. Images, tables, original page layout and typography are not reproduced. Extracted text is limited to one million characters; font coverage does not include every script or emoji.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What a DOCX transfer keeps</h2>
+<p>The converter reads the text out of the .docx and lays it out on PDF pages. It is a text transfer: the Word layout is not reproduced.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>In the DOCX</th><th>In the PDF</th></tr></thead>
+<tbody>
+<tr><td>Paragraphs</td><td>Paragraphs, reflowed to the page area</td></tr>
+<tr><td>Tables</td><td>Text lines; the grid is not rebuilt</td></tr>
+<tr><td>Images</td><td>Not included</td></tr>
+<tr><td>Fonts, colours and sizes</td><td>Plain text styling</td></tr>
+<tr><td>Page breaks</td><td>Decided by the PDF layout, not by the ones in the document</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 2,000-word document comes out as several pages. The page count follows the text and the page area, so changing the margins in Word does not move a break that the PDF layout decides for itself.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://ecma-international.org/publications-and-standards/standards/ecma-376/">ECMA-376 (Office Open XML)</a> &mdash; the standard a .docx document and an .xlsx workbook follow.</li>
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; a PDF page carries its own size and content stream, independent of any word processor layout (7.7.3).</li>
+</ul>
+</section>
+
+
+
 
 
 

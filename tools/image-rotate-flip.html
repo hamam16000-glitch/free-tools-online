@@ -669,6 +669,29 @@ Your image is processed locally in your browser and is never uploaded to our ser
 
 <section class="tool-guide"><h2>How Image Rotate and Flip works</h2><p>Rotate an image to a selected angle and flip it horizontally or vertically in the output's visible axes.</p><h3>Steps</h3><p>Load an image, adjust rotation and flips, choose a format, create the result and download.</p><h3>Example to check</h3><p>Rotating an 80 by 40 image by 90 degrees creates a 40 by 80 result. A horizontal flip then mirrors the rotated image left to right.</p><h3>Limits and review</h3><p>Arbitrary angles enlarge the output bounding box. JPEG needs a background for empty corners; PNG and WebP can retain transparency. Editing settings invalidates the old export.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>Rotation and flip are different operations</h2>
+<p>A rotation turns the picture; a flip mirrors it. Two 90 degree turns do not give the same result as one horizontal flip.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Action</th><th>What changes</th><th>Text in the picture</th></tr></thead>
+<tbody>
+<tr><td>Rotate 90 left or right</td><td>Width and height swap</td><td>Reads sideways</td></tr>
+<tr><td>Rotate 180</td><td>Width and height stay the same</td><td>Upside down</td></tr>
+<tr><td>Flip horizontal</td><td>Mirrored left to right</td><td>Reads backwards</td></tr>
+<tr><td>Flip vertical</td><td>Mirrored top to bottom</td><td>Reads upside down and backwards</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 4000 x 3000 photo rotated 90 degrees becomes 3000 x 4000: the sides swap. A page of text that has been flipped horizontally is unreadable to a person and to OCR, so correct the orientation rather than mirroring it.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.w3.org/TR/png-3/">W3C PNG specification</a> &mdash; PNG is stored losslessly and can carry an alpha channel, which is what a transparent background depends on.</li>
+<li><a href="https://developers.google.com/speed/webp">WebP documentation</a> &mdash; WebP supports lossy and lossless compression, and transparency.</li>
+</ul>
+</section>
+
+
+
 
 
 
