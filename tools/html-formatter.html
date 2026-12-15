@@ -104,6 +104,30 @@
 <p>HTML processing takes place locally in your browser. Your source code is not sent to an external formatting API.</p>
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>What the formatter touches and what it protects</h2>
+<p>This is a whitespace tool for block-level structure. It does not rewrite attributes, text or anything inside a protected element.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Content</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>Gaps between block elements</td><td>A line break is inserted, or the gap is removed when minifying</td></tr>
+<tr><td>Text content</td><td>Unchanged</td></tr>
+<tr><td>Spaces between inline elements</td><td>Unchanged, because the space is rendered on the page</td></tr>
+<tr><td>Attributes and comments</td><td>Retained</td></tr>
+<tr><td>script, style, pre, textarea, title</td><td>Preserved exactly as written</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Two adjacent div elements can gain a line break between them. Two adjacent span elements do not, because the space between them is visible on the page. That is also why minifying here removes only whitespace-only gaps between block-level elements: a general HTML minifier would change what the page looks like.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://html.spec.whatwg.org/">WHATWG HTML Standard</a> &mdash; whitespace collapsing, and the elements whose content is preserved as written.</li>
+<li><a href="https://www.w3.org/TR/css-text-3/">CSS Text Module Level 3</a> &mdash; how white space is collapsed and preserved when a page is rendered.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>

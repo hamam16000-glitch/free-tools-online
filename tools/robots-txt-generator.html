@@ -287,6 +287,29 @@ from its hosting provider.
 
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>How the parts of the file work together</h2>
+<p>A robots.txt file is a set of rules per crawler. The order of the lines does not decide which rule wins; the length of the path does.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Part</th><th>What it does</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>User-agent</td><td>Names the crawler the rule applies to</td><td>* for all, or Googlebot</td></tr>
+<tr><td>Disallow</td><td>Paths the crawler is asked to leave alone</td><td>Disallow: /private/</td></tr>
+<tr><td>Allow</td><td>A path that stays open, including inside a blocked folder</td><td>Allow: /private/public/</td></tr>
+<tr><td>Sitemap</td><td>Points at the sitemap file</td><td>Sitemap: https://example.com/sitemap.xml</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Disallow: /private/ closes everything under that folder. Adding Allow: /private/public/ reopens one folder inside it, because the most specific rule is the one that applies. Blocking a page from crawling is not the same as removing it from results: a blocked URL can still appear if other pages link to it.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309: Robots Exclusion Protocol</a> &mdash; the most specific matching rule wins, and an allow rule is used when an allow and a disallow are equivalent.</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt">Google: create and submit robots.txt</a> &mdash; what Google reads from robots.txt, and that blocking a crawl does not remove a page from results.</li>
+</ul>
+</section>
+
+
+
 
 
 

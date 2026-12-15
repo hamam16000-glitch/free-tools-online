@@ -368,6 +368,29 @@ to an external XML processing API.
 
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>Well-formed and valid are two different checks</h2>
+<p>This tool answers the first question. The second one needs a schema, which it does not read.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Check</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Well-formed</td><td>Tags open, close and nest correctly, and there is one root element</td></tr>
+<tr><td>Valid</td><td>The document matches a schema or DTD, which this tool does not check</td></tr>
+<tr><td>What gets indented</td><td>Simple element-only documents</td></tr>
+<tr><td>Mixed content</td><td>Left as it is, because indenting it would change the text</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A document with two root elements is not well-formed, and the status message says so. A document can be well-formed and still be invalid against its schema: the tool cannot tell you that, and no well-formedness check can.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.w3.org/TR/xml/">W3C XML 1.0</a> &mdash; well-formedness: properly nested tags and a single root element.</li>
+<li><a href="https://www.w3.org/TR/xmlschema-0/">XML Schema Part 0: Primer</a> &mdash; what validity against a schema adds beyond well-formedness.</li>
+</ul>
+</section>
+
+
+
 
 
 </div>

@@ -448,6 +448,29 @@ calling an external text-sorting API.
 
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>What the sort actually compares</h2>
+<p>The order depends on the option you pick and on the browser’s language-aware collation, not on character codes.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Option</th><th>How it compares</th></tr></thead>
+<tbody>
+<tr><td>Sort A-Z</td><td>Whole lines as text, in the browser’s language-aware order</td></tr>
+<tr><td>Sort Z-A</td><td>The same order, reversed</td></tr>
+<tr><td>Numbers, smallest first</td><td>Lines read as numbers, so 2 comes before 10</td></tr>
+<tr><td>Remove empty lines</td><td>Deletes blank and whitespace-only lines and leaves the rest as they are</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Sort A-Z puts 10 before 2, because it compares text and 1 comes before 2. Choose Numbers, smallest first when the lines are quantities. Accents and case are handled by the browser’s collation, so a word beginning with an accented letter sorts near its unaccented neighbour rather than after Z.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.unicode.org/reports/tr10/">UTS #10: Unicode Collation Algorithm</a> &mdash; the default order that locale-aware sorting follows.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator">MDN: Intl.Collator</a> &mdash; the browser API that sorts strings in a language-aware order.</li>
+</ul>
+</section>
+
+
+
 
 
 

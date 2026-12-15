@@ -411,6 +411,30 @@ text-processing API.
 
 </section>
 
+<section class="tool-guide tool-reference">
+<h2>What counts as a duplicate here</h2>
+<p>Matching is on the exact line. Everything else about the line, including its case and its trailing spaces, is part of the comparison.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Question</th><th>Answer on this page</th></tr></thead>
+<tbody>
+<tr><td>Which copy is kept?</td><td>The first one; later identical lines are removed</td></tr>
+<tr><td>Is the order kept?</td><td>Yes, the original order is preserved</td></tr>
+<tr><td>Is Apple the same as apple?</td><td>No, unless Ignore upper and lower case is ticked</td></tr>
+<tr><td>Does it sort the list?</td><td>No. That is what the Text Line Sorter is for</td></tr>
+<tr><td>What does the summary show?</td><td>Original, unique and removed line counts</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A list of 120 lines with 20 repeats reports 120 original, 100 unique and 20 removed. A line that differs only by a trailing space is a different line and survives, and so does a word that looks identical but is stored with a different accent encoding, because the comparison is on the characters.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://www.unicode.org/reports/tr15/">UAX #15: Unicode Normalization Forms</a> &mdash; the same visible letter can be one code point or a base plus a combining mark, which is why two lines that look identical can differ.</li>
+<li><a href="https://www.unicode.org/reports/tr29/">UAX #29: Unicode Text Segmentation</a> &mdash; grapheme clusters are the user-perceived characters, and word and sentence boundaries are separate rules from character counting.</li>
+</ul>
+</section>
+
+
+
 
 
 
