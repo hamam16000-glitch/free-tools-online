@@ -185,6 +185,30 @@ File downloaded successfully.
 
 <section class="tool-guide"><h2>How PDF Text to Excel works</h2><p>Extract embedded PDF text fragments into a real XLSX sheet with Page and Text columns.</p><h3>Steps</h3><p>Select a text-based PDF, convert it, then open the XLSX and check extracted fragments against the source.</p><h3>Example to check</h3><p>A fragment 'Page 2' found on the second page appears in a row whose Page value is 2.</p><h3>Limits and review</h3><p>Original table columns, cell types, formulas and visual layout are not reconstructed. Scanned PDFs have no embedded text to extract; use OCR first. Text order follows the PDF's stored content order.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What lands in the spreadsheet</h2>
+<p>Each page’s text fragments become rows, and the page number is written beside them so a row can be traced back.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>In the PDF</th><th>In the XLSX</th></tr></thead>
+<tbody>
+<tr><td>Page number</td><td>A Page column, one value per row</td></tr>
+<tr><td>Text fragment</td><td>A Text column</td></tr>
+<tr><td>A table cell</td><td>Usually its own row; a wrapped cell can arrive as two</td></tr>
+<tr><td>Numbers</td><td>Text, not numeric cells</td></tr>
+<tr><td>Images and layout</td><td>Not included</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A three-page price list gives rows tagged Page 1, Page 2 and Page 3. Because a wrapped cell can arrive as two rows, check the row count against the page before you sort or sum anything.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://ecma-international.org/publications-and-standards/standards/ecma-376/">ECMA-376 (Office Open XML)</a> &mdash; the standard an .xlsx workbook follows.</li>
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; text fragments come from the text-showing operators, not from a table structure (9.4).</li>
+</ul>
+</section>
+
+
+
 
 
 

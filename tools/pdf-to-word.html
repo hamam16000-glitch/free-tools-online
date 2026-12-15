@@ -185,6 +185,30 @@ DOCX downloaded successfully.
 
 <section class="tool-guide"><h2>How PDF Text to Word works</h2><p>Create a real DOCX document containing embedded PDF text as paragraphs.</p><h3>Steps</h3><p>Select a text PDF, convert it, review the extracted text, then download and open the DOCX.</p><h3>Example to check</h3><p>Text extracted from successive pages is written as document paragraphs with page boundaries where possible.</p><h3>Limits and review</h3><p>This is text extraction, not full document reconstruction. Original tables, images, fonts and layout are not reproduced. Scanned pages require OCR. Check reading order before editing or sharing the Word file.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What comes across into the DOCX</h2>
+<p>The converter reads the text layer and writes it as Word paragraphs. It is a text transfer, not a layout reconstruction.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>In the PDF</th><th>In the DOCX</th></tr></thead>
+<tbody>
+<tr><td>Body text</td><td>Paragraphs of text</td></tr>
+<tr><td>Tables</td><td>Text lines; cells are not rebuilt as a table</td></tr>
+<tr><td>Images</td><td>Not included</td></tr>
+<tr><td>Columns and page layout</td><td>Not preserved</td></tr>
+<tr><td>A scanned page</td><td>Nothing: there is no text layer to read</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A two-page text PDF with six paragraphs produces a DOCX with six paragraphs and no page breaks. Check the last sentence of page 1 against the first sentence of page 2: that is where a paragraph split across pages shows up.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://ecma-international.org/publications-and-standards/standards/ecma-376/">ECMA-376 (Office Open XML)</a> &mdash; the standard a .docx file follows: a package of XML parts rather than a picture of a page.</li>
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; text is drawn by text-showing operators, which is why extracting it gives characters rather than paragraphs (9.4).</li>
+</ul>
+</section>
+
+
+
 
 
 <section class="fto-faq" aria-labelledby="ftoFaqH"><h2 id="ftoFaqH">Common questions</h2><h3>Will my PDF layout be kept in Word?</h3><p>No. The DOCX contains the text as paragraphs. Tables, images and fonts are not reproduced.</p><h3>Does it work on scanned PDFs?</h3><p>No. Scanned pages need OCR first because they contain no embedded text.</p><h3>What should I check before editing?</h3><p>Read the extracted text for reading order and missing line breaks, especially in columns.</p><h3>Is it a real Word file?</h3><p>Yes. It is a real DOCX that opens in Word and other editors.</p></section>

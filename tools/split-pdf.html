@@ -503,6 +503,28 @@ Your PDF is processed locally in your browser. It is not uploaded to our server.
 
 <section class="tool-guide"><h2>How Split PDF Files works</h2><p>Separate a PDF after a chosen page, in fixed-size groups or into single-page files.</p><h3>Steps</h3><p>Load a PDF, choose the split mode and valid page amount, review planned ranges and split.</p><h3>Example to check</h3><p>Splitting a four-page PDF into groups of two creates two two-page files in the original order.</p><h3>Limits and review</h3><p>Page numbers are one-based. Encrypted or damaged files may not load. Document-level signatures, forms and bookmarks may not be retained when pages are copied to separate files.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>The three split modes and what each returns</h2>
+<p>The mode decides how many files come out, and the page count decides the size of the last one.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Mode</th><th>Files produced</th><th>When it fits</th></tr></thead>
+<tbody>
+<tr><td>After page N</td><td>2</td><td>You know where the chapter ends</td></tr>
+<tr><td>Every N pages</td><td>ceil(total pages / N)</td><td>You need parts of a set size for an upload limit</td></tr>
+<tr><td>Single pages</td><td>One per page</td><td>You need to send or sign one page at a time</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 13-page file split after page 5 gives 5 pages and 8 pages. Split every 4 pages, the same file gives four files of 4, 4, 4 and 1 pages: the last file is short, and that is expected. Pages are copied rather than re-encoded, so the total size stays close to the original.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; the page tree a split has to walk to find page boundaries (7.7.3).</li>
+<li><a href="https://pdf-lib.js.org/">pdf-lib</a> &mdash; the library this page uses to copy selected pages into a new document.</li>
+</ul>
+</section>
+
+
+
 
 
 

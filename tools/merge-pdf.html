@@ -335,6 +335,32 @@ Clear
 
 <section class="tool-guide"><h2>How Merge PDF Files works</h2><p>Combine selected PDF page sequences into one output PDF in the order shown.</p><h3>Steps</h3><p>Add at least two PDFs, arrange their order, merge, then check page order in the downloaded file.</p><h3>Example to check</h3><p>Two four-page PDFs produce an eight-page result. Existing page rotation is retained when pages are copied.</p><h3>Limits and review</h3><p>Encrypted or damaged PDFs may not load. Document-level bookmarks, signatures, forms and metadata may not survive copying. Use a copy of important signed documents and review the final file.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What a merge keeps and what it drops</h2>
+<p>A merge builds a new document and copies pages into it. Anything stored on a page travels with that page; anything stored once for the whole document stays behind.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Element</th><th>After merging</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Page content: text, images, vector art</td><td>Kept</td><td>Stored in the page object that is copied</td></tr>
+<tr><td>Page size and rotation</td><td>Kept</td><td>Part of the same page object</td></tr>
+<tr><td>Bookmarks (the outline)</td><td>Dropped</td><td>The outline is one tree per document, not a property of a page</td></tr>
+<tr><td>Form fields</td><td>No longer fillable</td><td>The interactive form is a document-level object; a printed appearance can survive as page content</td></tr>
+<tr><td>Digital signatures</td><td>No longer valid</td><td>A signature is a digest over a byte range of the file it was applied to</td></tr>
+<tr><td>Title, author, keywords</td><td>Dropped</td><td>The information dictionary belongs to the document</td></tr>
+<tr><td>Embedded files</td><td>Dropped</td><td>Stored in a document-level name tree</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>Three files of 4, 2 and 7 pages give 13 pages. After merging, check page 1 and page 13 against the originals: they should be the first page of the first file and the last page of the third. If one input is password-protected the merge stops rather than skipping it, so remove the password in a PDF app and add the file again.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; page tree (7.7.3), outlines (12.3.3), interactive forms (12.7), signature byte range (12.8), document information (14.3).</li>
+<li><a href="https://pdf-lib.js.org/">pdf-lib</a> &mdash; the library this page uses; its copyPages copies pages from a source document into a target document.</li>
+</ul>
+</section>
+
+
+
 
 
 

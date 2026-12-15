@@ -229,6 +229,28 @@ PDF downloaded successfully.
 
 <section class="tool-guide"><h2>How Image-based PDF Compressor works</h2><p>Re-encode rendered PDF pages as JPEG images while retaining their visible physical dimensions.</p><h3>Steps</h3><p>Choose a PDF up to 50 MB and 100 pages, select a quality level, compress and inspect the new size and appearance.</p><h3>Example to check</h3><p>A 200 by 300 point page stays 200 by 300 points rather than growing with raster resolution. If the new file is larger, the original is retained.</p><h3>Limits and review</h3><p>A smaller image-based result loses selectable text, links, forms, signatures and accessibility structure. Fine text can become blurry. Keep the original and use this only when those losses are acceptable.</p><h3>Where your data goes</h3><p>Your selected files and entered content are processed in your browser. Processing does not upload them to a conversion, QR or AI API. The site serves the scripts, fonts and any OCR models needed for the task.</p></section>
 
+<section class="tool-guide tool-reference">
+<h2>What the compressor does to the pages</h2>
+<p>The compressor renders each page and re-encodes it as a JPEG at the quality you pick. That is what makes the file smaller, and it is why the text layer does not survive.</p>
+<div class="ref-scroll"><table class="ref-table">
+<thead><tr><th>Input</th><th>Result</th><th>Text layer</th></tr></thead>
+<tbody>
+<tr><td>Scan or photo-heavy PDF</td><td>Usually a large reduction</td><td>There was none to begin with</td></tr>
+<tr><td>Text PDF</td><td>Smaller file, but each page becomes a picture</td><td>Lost</td></tr>
+<tr><td>Already-compressed scan</td><td>Little gain, and quality can drop</td><td>There was none to begin with</td></tr>
+</tbody>
+</table></div>
+<h3>Worked example</h3>
+<p>A 40-page scan at the Medium setting is 40 re-encoded images. Compare Low and High on a single page first: file size and the legibility of small print both move with that setting, and the page you check is the one you should trust.</p>
+<h3>Sources</h3>
+<ul class="ref-sources">
+<li><a href="https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf">ISO 32000-1:2008 (PDF 1.7)</a> &mdash; DCTDecode decodes image data encoded in JPEG baseline (7.4.8).</li>
+<li><a href="https://jpeg.org/jpeg/">JPEG (ISO/IEC 10918)</a> &mdash; JPEG compression is lossy: detail removed at encoding does not come back.</li>
+</ul>
+</section>
+
+
+
 
 
 
