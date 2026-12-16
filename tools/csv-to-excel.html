@@ -12,19 +12,13 @@
 
 
 
-
-
 <link rel="canonical" href="https://hamam16000-glitch.github.io/free-tools-online/tools/csv-to-excel.html">
 
 
 
 
 
-
-
-
-<script src="../assets/js/toolkit.js?v=repair-4"></script>
-
+<script defer src="../assets/js/toolkit.js?v=perf-8"></script>
 
 
 
@@ -74,7 +68,6 @@ margin:15px;
 }
 
 </style>
-
 
 <style id="csv-final-ui">
 
@@ -139,11 +132,11 @@ margin:15px;
 
 </style>
 
-<link rel="stylesheet" href="../assets/css/shared-fd06c179551d.css"><link rel="stylesheet" href="../assets/css/shared-85a0267efccc.css"><link rel="stylesheet" href="../css/discovery-links.css">
+<link rel="stylesheet" href="../assets/css/tools-bundle-9fbf2d44d3.css">
 
-<link rel="stylesheet" href="../css/tool-common.css?v=repair-4">
-<link rel="stylesheet" href="../assets/css/shared-1504f2122580.css" id="fto-editorial-repair-style"><link rel="stylesheet" href="../css/fto-preview-inner.css">
-<link rel="stylesheet" href="../assets/css/quality-20261119.css"><script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><link rel="stylesheet" href="../css/fto-batch29.css?v=b29"></head>
+
+<script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><meta name="fto-vendor" content="../vendor/sheetjs/xlsx.full.min.js"><script defer src="../assets/js/vendor-loader.js"></script>
+</head>
 
 <body class="fto-v2-secondary">
 <div class="fto-v2-sitebar" role="banner"><div class="fto-v2-sitebar-inner">
@@ -159,7 +152,6 @@ margin:15px;
   <span aria-hidden="true">›</span>
   <span aria-current="page">CSV To Excel Converter</span>
 </nav>
-
 
 <h1>CSV to Excel Converter</h1>
 
@@ -190,15 +182,11 @@ Choose CSV File
 
 </div>
 
-
 <div id="status"></div>
 
 <div id="downloadSuccess" class="download-success" role="status" aria-live="polite">
 File downloaded successfully.
 </div>
-
-
-<script src="../vendor/sheetjs/xlsx.full.min.js"></script>
 
 
 
@@ -230,9 +218,7 @@ File downloaded successfully.
 
 
 
-
 </div>
-
 
 
 <section class="fto-faq" aria-labelledby="ftoFaqH"><h2 id="ftoFaqH">Common questions</h2><h3>Why does 00123 stay 00123 and not become 123?</h3><p>Every CSV field is kept as literal text. This protects ID numbers, phone numbers and codes with leading zeros from being changed by automatic number detection.</p><h3>Will formulas like =2+2 be calculated?</h3><p>No. They stay as text in the cell. The converter does not run formulas, which also avoids unwanted formula execution from untrusted files.</p><h3>What file size can I convert?</h3><p>CSV files up to 25 MB. Larger files should be split first.</p><h3>Why do my columns look wrong?</h3><p>CSV files can use commas, semicolons or tabs, and different text encodings. Check the separator and any non-English text in the result before relying on it.</p></section>
@@ -249,10 +235,10 @@ File downloaded successfully.
   </div>
 </section>
 
-<script src="../assets/js/tools/csv-to-excel.js?v=repair-4"></script><script src="../assets/js/tools/fto-office-plus.js?v=b38"></script>
+<script defer src="../assets/js/tools/csv-to-excel.js?v=repair-4"></script><script defer src="../assets/js/tools/fto-office-plus.js?v=b38"></script>
 
 <!-- FTO-EDITORIAL-REPAIR-V1 -->
 <aside class="fto-practice" aria-label="More help"><h2>Practice: test leading zeros and formula-like data</h2><p>Save these three CSV rows as a UTF-8 file: <code>label,value</code>, <code>PostalCode,00123</code>, and <code>Input,=2+2</code>. Convert the file and open it in Excel or another spreadsheet program. The second row should retain <code>00123</code> as text; the third should show the literal characters <code>=2+2</code>, not a calculated result of 4.</p><h3>Common import problems</h3><p>CSV files may use semicolons instead of commas, double quotes to surround fields, or unusual text encodings. Inspect a few rows before trusting the export. Because this converter intentionally preserves raw text, calculations require manually converting intended numeric columns into numbers after checking their content.</p><p><strong>Explore further:</strong> <a href="../guides/text-and-data.html">Text and Data Tools: Counts, Encodings and Safe Exports</a> — practical checks, examples and limitations.</p></aside>
-<footer class="tool-footer"><p>Free Tools Online · Browser-based tools with clear limitations.</p><nav aria-label="Site information" class="quality-footer-nav"><a href="../index.html">Home</a><a href="../guides/">Guides</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../../">Calculator hub</a></nav></footer><script src="../assets/js/fto-preview-inner.js"></script>
+<footer class="tool-footer"><p>Free Tools Online · Browser-based tools with clear limitations.</p><nav aria-label="Site information" class="quality-footer-nav"><a href="../index.html">Home</a><a href="../guides/">Guides</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../../">Calculator hub</a></nav></footer><script defer src="../assets/js/fto-preview-inner.js"></script>
 </body>
 </html>
