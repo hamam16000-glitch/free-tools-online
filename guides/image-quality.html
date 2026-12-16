@@ -1,39 +1,90 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Image Compression, Resizing and Format Choices | Free Tools Online</title>
-<meta name="description" content="Learn when to resize, crop, compress or convert PNG, JPEG and WebP, with realistic quality and transparency checks.">
+<meta name="description" content="When to resize, crop, compress or convert an image, how PNG, JPEG and WebP differ, and how to check the result before you publish it.">
 <link rel="canonical" href="https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html">
 <meta property="og:type" content="article"><meta property="og:title" content="Image Compression, Resizing and Format Choices | Free Tools Online">
-<meta property="og:description" content="Learn when to resize, crop, compress or convert PNG, JPEG and WebP, with realistic quality and transparency checks."><meta property="og:url" content="https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html">
+<meta property="og:description" content="When to resize, crop, compress or convert an image, how PNG, JPEG and WebP differ, and how to check the result before you publish it."><meta property="og:url" content="https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html">
 
 
 
 <meta name="google-adsense-account" content="ca-pub-4791337719438849"><link rel="stylesheet" href="../assets/css/shared-9ed5e5f9049b.css"><link rel="stylesheet" href="../css/fto-preview-inner.css">
-<link rel="stylesheet" href="../assets/css/quality-20261119.css"><script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4791337719438849" crossorigin="anonymous"></script></head><body class="fto-v2-secondary">
+<link rel="stylesheet" href="../assets/css/quality-20261119.css"><script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4791337719438849" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does compressing an image twice make it worse?","acceptedAnswer":{"@type":"Answer","text":"Yes, for lossy formats. Each JPEG or lossy WebP save discards detail again, so work from the original or from one saved copy rather than re-saving a compressed file repeatedly."}},{"@type":"Question","name":"Why did my transparent logo turn black?","acceptedAnswer":{"@type":"Answer","text":"Because JPEG has no transparency. The transparent area was filled with a colour during conversion. Use PNG or WebP, or flatten the logo onto the exact background colour first."}},{"@type":"Question","name":"Is a bigger file always a better image?","acceptedAnswer":{"@type":"Answer","text":"No. Beyond the size the destination displays or prints, extra pixels add weight without visible detail. Match the pixel dimensions to the use."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Image Compression, Resizing and Format Choices","description":"When to resize, crop, compress or convert an image, how PNG, JPEG and WebP differ, and how to check the result before you publish it.","url":"https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html","dateModified":"2026-12-16","inLanguage":"en","author":{"@type":"Person","name":"Adam Rowan","url":"https://hamam16000-glitch.github.io/author.html"},"publisher":{"@type":"Organization","name":"Free Tools Online","url":"https://hamam16000-glitch.github.io/free-tools-online/"},"isPartOf":{"@type":"WebSite","name":"Free Tools Online","url":"https://hamam16000-glitch.github.io/free-tools-online/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free Tools Online","item":"https://hamam16000-glitch.github.io/free-tools-online/"},{"@type":"ListItem","position":2,"name":"Practical Guides","item":"https://hamam16000-glitch.github.io/free-tools-online/guides/"},{"@type":"ListItem","position":3,"name":"Image Compression, Resizing and Format Choices","item":"https://hamam16000-glitch.github.io/free-tools-online/guides/image-quality.html"}]}]}</script></head><body class="fto-v2-secondary">
 <div class="fto-v2-sitebar" role="banner"><div class="fto-v2-sitebar-inner">
 <a class="fto-v2-brand" href="../index.html"><span class="fto-v2-bolt" aria-hidden="true">⚡</span><span>Free Tools Online</span></a>
 <nav class="fto-v2-nav" aria-label="Main navigation"><a href="../index.html#pdf-tools">PDF Tools</a><a href="../index.html#image-tools">Image Tools</a><a href="../index.html#text-tools">Text Tools</a><a href="../about.html">About</a></nav>
 <button type="button" id="ftoV2Theme" class="fto-v2-theme" aria-label="Use dark theme" aria-pressed="false">☾</button>
 </div></div><header><nav aria-label="Breadcrumb"><a href="../">Home</a> / <a href="index.html">Practical Guides</a> / Images</nav></header>
 <main><article><h1>Image Compression, Resizing and Format Choices</h1><p class="intro">Learn when to resize, crop, compress or convert PNG, JPEG and WebP, with realistic quality and transparency checks.</p>
+<p class="tool-byline">By <a href="../../author.html" rel="author">Adam Rowan</a> · Last updated 16 December 2026</p>
 <h2>Four operations that are often confused</h2>
-<p><strong>Resize</strong> changes pixel dimensions. <strong>Crop</strong> removes part of the scene. <strong>Convert</strong> changes the file's encoding format. <strong>Compress</strong> aims to reduce encoded file size. Sometimes one action also affects the others, but no single setting is right for every image.</p>
-<p>Use <a href="../tools/image-resizer.html">Image Resizer</a> to set dimensions, <a href="../tools/image-cropper.html">Image Cropper</a> to select the content, <a href="../tools/image-converter.html">Image Format Converter</a> to change an encoding and <a href="../tools/image-compressor.html">Image Compressor</a> to test an export trade-off.</p>
-<h2>Pixel size and file size are different</h2>
-<p>An image measuring 4000 × 3000 pixels contains 12 million pixels. A 1200 × 900 copy contains about 1.08 million pixels, but you cannot determine its final byte count from pixel dimensions alone. Encoding settings, visual detail, transparency and metadata all affect size.</p>
-<p>Example: a photograph for an article may be unnecessarily large at 4000 pixels wide if it will appear at 900 pixels. Resizing first generally reduces the data the encoder needs to store. For a logo with thin lettering, resizing too far makes the text hard to read even if the file becomes tiny.</p>
+<p>Resize changes pixel dimensions. Crop removes part of the frame. Compress re-encodes the pixels you keep. Convert changes the file format. They solve different problems, and doing them in the wrong order is the usual reason a picture ends up soft, oversized or wrongly cropped.</p>
+<p>Order matters. Crop first, so you are not storing pixels you will delete. Resize second, to the largest size the destination actually needs. Compress or convert last, so the encoder only has to do its work once. Running a JPEG through three separate tools compounds the loss each time, because every re-encode of a lossy format discards detail again.</p>
+
+<h2>Pixel size and file size are different things</h2>
+<p>Pixel dimensions decide how much detail exists. File size is what those pixels weigh after encoding. A 4000×3000 photo can be 3 MB as JPEG or 30 MB as PNG, and a 600×600 icon can be 8 KB as PNG and 90 KB as JPEG. Neither number tells you whether the image is good; the destination decides that.</p>
+<p>Two practical rules cover most cases. A screen image is usually shown at 1× or 2× its CSS size, so 2× the display width is the useful ceiling for photographs. A printed image needs roughly 300 pixels per inch at final size, which for a 6-inch-wide print means about 1800 pixels across. Anything beyond that is weight with no visible benefit.</p>
+
 <h2>Choose the format by the content</h2>
-<p><strong>JPEG</strong> is common for photographs but uses lossy encoding and does not preserve alpha transparency. <strong>PNG</strong> supports transparency and crisp graphics, though photographs can be relatively large. <strong>WebP</strong> can encode photos or graphics and may preserve alpha, but compatibility should be checked against the destination workflow. The best choice is the one that meets your destination's format rules and keeps the necessary detail.</p>
-<h2>Transparent backgrounds and white fills</h2>
-<p>A transparent PNG logo can appear to have a white background when previewed on a white page. Before converting to JPEG, view it on a contrasting background: JPEG cannot preserve the transparent region. If a white background is acceptable, explicitly choose it; otherwise export as PNG or a supported transparent WebP.</p>
-<h2>Practical example: preparing a product image</h2>
-<ol><li>Keep the original file unchanged.</li><li>Crop out unwanted surrounding space while keeping the product completely visible.</li><li>Resize to the actual target dimensions, for example 1200 × 1200 if the platform asks for a square image.</li><li>Try WebP or JPEG for a photograph and compare it with a PNG only if the destination supports both.</li><li>Inspect fabric textures, hair, fine text and edge halos at 100% zoom. Measure the real output file size rather than guessing from the quality slider.</li></ol>
-<h2>EXIF rotation and color management</h2>
-<p>Some source photos contain orientation metadata or embedded color profiles. A browser canvas export may normalize orientation and may not keep every metadata field. Review the exported image in the actual app where it will be used. If accurate color reproduction is critical, use a color-managed professional workflow and inspect the final export on a calibrated display.</p>
-<h2>When the image contains private content</h2>
-<p>Working in the browser can avoid uploading the original to a conversion server, but it does not prevent someone with access to your computer, browser or downloaded files from seeing it. Remove sensitive metadata or hidden material using a dedicated inspection tool when necessary. See our <a href="../privacy.html">privacy disclosures</a>.</p>
-<h2>Frequently asked questions</h2><h3>Does setting 90% quality always make a file smaller?</h3><p>No. The original codec, resolution and visual detail matter. Compare the actual output bytes.</p>
-<h3>Can I restore detail after shrinking an image?</h3><p>Resizing down discards detail. Enlarging the smaller file does not recreate the original information.</p>
-<h3>Which format should a transparent logo use?</h3><p>PNG is a reliable choice when transparency and sharp edges matter; WebP is another option when supported.</p></article><hr><p><a class="back" href="index.html">← More practical guides</a></p></main>
+<table class="ref-table">
+<thead><tr><th>Format</th><th>Compression</th><th>Transparency</th><th>Best for</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>JPEG</td><td>Lossy</td><td>No</td><td>Photographs, gradients, anything with continuous tone</td><td>Sharp text and hard edges develop ringing; each save loses more</td></tr>
+<tr><td>PNG</td><td>Lossless</td><td>Yes</td><td>Screenshots, logos, line art, images with text</td><td>Large for photographs</td></tr>
+<tr><td>WebP</td><td>Lossy or lossless</td><td>Yes</td><td>Web images where a modern browser is guaranteed</td><td>Some older editors and pipelines cannot open it</td></tr>
+</tbody></table>
+<p>The PNG specification defines a lossless format, which is why text stays crisp and why photographs become large. Google's WebP documentation describes both a lossy and a lossless mode plus alpha transparency, which makes it a reasonable single format for a website. JPEG remains the safest choice when a file has to open anywhere.</p>
+
+<h2>Transparency and white fills</h2>
+<p>JPEG has no alpha channel. Saving a transparent logo as JPEG does not fail loudly; it fills the transparent area with a colour, often white or black, and the result looks wrong on a coloured page. If you need transparency, keep PNG or WebP. If the destination only accepts JPEG, place the logo on the exact background colour it will sit on before converting, and check the edges at 200% zoom for a halo.</p>
+
+<h2>Rotation, EXIF and colour</h2>
+<p>Phone photos carry an EXIF orientation tag: the pixels are stored one way and the tag tells the viewer to rotate them. Some editors apply the tag and some ignore it, so an image can look upright in one program and sideways in another. After any rotation, re-save the file so the orientation is baked into the pixels rather than left in metadata.</p>
+<p>Colour profiles behave the same way. A photo tagged with a wide-gamut profile can look dull or oversaturated in a program that ignores the tag. For web use, converting to sRGB before resizing avoids most surprises, because sRGB is what browsers assume.</p>
+
+<h2>Worked example: a product photo for a marketplace</h2>
+<ol>
+<li>Start with the camera original, 4032×3024, 3.4 MB, and keep it untouched.</li>
+<li>Crop to a square around the product with <a href="../tools/image-cropper.html">Image Cropper</a>, so no background is stored that will be discarded.</li>
+<li>Resize to 1200×1200 with <a href="../tools/image-resizer.html">Image Resizer</a>, which is more than the marketplace's 1000-pixel display and leaves room for zoom.</li>
+<li>Compress as JPEG at a quality setting around 80 with <a href="../tools/image-compressor.html">Image Compressor</a>, then compare the label text against the original at 100% zoom.</li>
+<li>If the listing needs WebP, produce it with <a href="../tools/image-converter.html">Image Converter</a> from the resized file rather than from the compressed one, so the second encode does not stack on the first.</li>
+<li>Check the result: 1200×1200 pixels, well under the upload limit, text still readable, no halo where the product meets the background.</li>
+</ol>
+
+
+<h2>Quality settings are a trade, not a dial to max out</h2>
+<p>A JPEG quality of 100 does not mean lossless; it means the encoder keeps almost everything it can while still being lossy, and the file can be several times larger than one saved at 80 for no visible gain. The useful test is a side-by-side comparison at 100% zoom on the part of the image with the most detail: fine text, hair, fabric texture or a hard edge against a flat background.</p>
+<p>For photographs, the range that usually survives scrutiny is roughly 75 to 85. Below about 60, flat areas develop visible blocks and gradients start to band. For screenshots and diagrams, do not use JPEG at all: hard edges are exactly what a lossy encoder handles worst, and a PNG of a screenshot is often smaller as well as sharper.</p>
+
+<h2>Screenshots, text and thin lines</h2>
+<p>If the image contains text, treat it as a document rather than a photograph. Keep it as PNG or lossless WebP, size it so the text is readable at the size it will be displayed, and never scale it up afterwards. Enlarging a screenshot does not add detail; it interpolates, and text becomes soft at exactly the moment it needs to be sharp.</p>
+<p>The same applies to logos and icons: a 200-pixel-wide logo scaled to 600 pixels will look blurry on a high-density screen. If you have the vector original, export it at the size you need instead of resizing a bitmap, and if you do not, keep the largest bitmap you have and downscale rather than upscale.</p>
+
+<h2>What "compressed" should not cost you</h2>
+<p>Compression should remove detail you cannot see at the size the image is used, not detail you can. If a viewer has to lean in to read a label, or if a product's edge against the background has gained a fringe, the setting went too far and the file is not saving you anything worth having.</p>
+<h2>How to check an image before publishing</h2>
+<ul>
+<li>Zoom to 100% and read the smallest text in the image.</li>
+<li>Look at a hard edge against a flat background for ringing or blocks.</li>
+<li>Confirm the pixel dimensions, not just the file size.</li>
+<li>Open the file in a second program to catch orientation and colour-profile surprises.</li>
+<li>Check that transparency survived, if the design depends on it.</li>
+</ul>
+<p>All processing here happens in your browser, which the <a href="../privacy.html">Privacy Policy</a> describes. That matters for photographs with people, documents or location data in them, and it does not remove the risk of a shared device or a browser extension.</p>
+
+<h2>Sources</h2>
+<ul class="ref-sources">
+<li><a href="https://www.w3.org/TR/png-3/" rel="noopener">W3C: PNG Specification (Third Edition)</a> — lossless compression, alpha transparency and the format's defined behaviour.</li>
+<li><a href="https://developers.google.com/speed/webp/docs/compression" rel="noopener">Google: WebP Compression Techniques</a> — the lossy and lossless modes and what each is suited to.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Does compressing an image twice make it worse?</h3>
+<p>Yes, for lossy formats. Each JPEG or lossy WebP save discards detail again, so work from the original or from one saved copy rather than re-saving a compressed file repeatedly.</p>
+<h3>Why did my transparent logo turn black?</h3>
+<p>Because JPEG has no transparency. The transparent area was filled with a colour during conversion. Use PNG or WebP, or flatten the logo onto the exact background colour first.</p>
+<h3>Is a bigger file always a better image?</h3>
+<p>No. Beyond the size the destination displays or prints, extra pixels add weight without visible detail. Match the pixel dimensions to the use.</p></article><hr><p><a class="back" href="index.html">← More practical guides</a></p></main>
 <footer><p>Free Tools Online · Browser-based tools with clear limitations.</p><nav aria-label="Site information" class="quality-footer-nav"><a href="../index.html">Home</a><a href="../guides/">Guides</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../../">Calculator hub</a></nav></footer><script src="../assets/js/fto-preview-inner.js"></script>
 </body></html>

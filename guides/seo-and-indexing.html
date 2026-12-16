@@ -1,35 +1,86 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sitemaps, Robots.txt, Canonical URLs and Indexing | Free Tools Online</title>
-<meta name="description" content="A practical technical SEO guide explaining discovery versus indexing, robots.txt placement, canonical tags, and Search Console verification.">
+<title>Sitemaps, Robots.txt, Canonicals and Indexing | Free Tools Online</title>
+<meta name="description" content="The difference between discovery and indexing, how sitemaps and robots.txt actually work, what canonicals do, and how to diagnose a page that will not appear in search.">
 <link rel="canonical" href="https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html">
-<meta property="og:type" content="article"><meta property="og:title" content="Sitemaps, Robots.txt, Canonical URLs and Indexing | Free Tools Online">
-<meta property="og:description" content="A practical technical SEO guide explaining discovery versus indexing, robots.txt placement, canonical tags, and Search Console verification."><meta property="og:url" content="https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Sitemaps, Robots.txt, Canonicals and Indexing | Free Tools Online">
+<meta property="og:description" content="The difference between discovery and indexing, how sitemaps and robots.txt actually work, what canonicals do, and how to diagnose a page that will not appear in search."><meta property="og:url" content="https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html">
 
 
 
 <meta name="google-adsense-account" content="ca-pub-4791337719438849"><link rel="stylesheet" href="../assets/css/shared-9ed5e5f9049b.css"><link rel="stylesheet" href="../css/fto-preview-inner.css">
-<link rel="stylesheet" href="../assets/css/quality-20261119.css"><script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4791337719438849" crossorigin="anonymous"></script></head><body class="fto-v2-secondary">
+<link rel="stylesheet" href="../assets/css/quality-20261119.css"><script defer src="../assets/js/retire-ad-worker.js?v=20261119"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4791337719438849" crossorigin="anonymous"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does submitting a sitemap get my pages indexed?","acceptedAnswer":{"@type":"Answer","text":"No. It tells the engine the URLs exist and are worth fetching. Indexing still depends on the page being reachable, indexable and worth storing."}},{"@type":"Question","name":"Can robots.txt hide a page from search results?","acceptedAnswer":{"@type":"Answer","text":"Not reliably. It blocks crawling, and a blocked URL can still be listed if it is linked from elsewhere. Use noindex on the page if you need it out of the index."}},{"@type":"Question","name":"Do I need both a canonical and a noindex?","acceptedAnswer":{"@type":"Answer","text":"No. A page you want indexed gets a canonical pointing to itself. A page you do not want indexed gets noindex. Using both sends mixed signals."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Sitemaps, Robots.txt, Canonical URLs and Indexing","description":"The difference between discovery and indexing, how sitemaps and robots.txt actually work, what canonicals do, and how to diagnose a page that will not appear in search.","url":"https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html","dateModified":"2026-12-16","inLanguage":"en","author":{"@type":"Person","name":"Adam Rowan","url":"https://hamam16000-glitch.github.io/author.html"},"publisher":{"@type":"Organization","name":"Free Tools Online","url":"https://hamam16000-glitch.github.io/free-tools-online/"},"isPartOf":{"@type":"WebSite","name":"Free Tools Online","url":"https://hamam16000-glitch.github.io/free-tools-online/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free Tools Online","item":"https://hamam16000-glitch.github.io/free-tools-online/"},{"@type":"ListItem","position":2,"name":"Practical Guides","item":"https://hamam16000-glitch.github.io/free-tools-online/guides/"},{"@type":"ListItem","position":3,"name":"Sitemaps, Robots.txt, Canonical URLs and Indexing","item":"https://hamam16000-glitch.github.io/free-tools-online/guides/seo-and-indexing.html"}]}]}</script></head><body class="fto-v2-secondary">
 <div class="fto-v2-sitebar" role="banner"><div class="fto-v2-sitebar-inner">
 <a class="fto-v2-brand" href="../index.html"><span class="fto-v2-bolt" aria-hidden="true">⚡</span><span>Free Tools Online</span></a>
 <nav class="fto-v2-nav" aria-label="Main navigation"><a href="../index.html#pdf-tools">PDF Tools</a><a href="../index.html#image-tools">Image Tools</a><a href="../index.html#text-tools">Text Tools</a><a href="../about.html">About</a></nav>
 <button type="button" id="ftoV2Theme" class="fto-v2-theme" aria-label="Use dark theme" aria-pressed="false">☾</button>
 </div></div><header><nav aria-label="Breadcrumb"><a href="../">Home</a> / <a href="index.html">Practical Guides</a> / SEO</nav></header>
-<main><article><h1>Sitemaps, Robots.txt, Canonical URLs and Indexing</h1><p class="intro">A practical technical SEO guide explaining discovery versus indexing, robots.txt placement, canonical tags, and Search Console verification.</p>
-<h2>Discovery is not the same as indexing</h2>
-<p>A search engine first needs to discover a URL, then crawl it, evaluate its content and potentially index it. A URL appearing in a sitemap only assists discovery. It is not a command to include the page in search results, and neither an HTML canonical tag nor a request in Search Console guarantees indexing.</p>
-<p>To investigate a missing page, begin with <strong>Google Search Console → URL Inspection</strong>, not by editing every SEO tag. Check whether the page is known to Google, whether crawling was allowed, the last fetch result, the selected canonical and any “Discovered – currently not indexed” or “Crawled – currently not indexed” status.</p>
+<main><article><h1>Sitemaps, Robots.txt, Canonical URLs and Indexing</h1><p class="intro">A practical technical SEO guide explaining discovery versus indexing, robots.txt placement, canonical tags, and how to check a real problem.</p>
+<p class="tool-byline">By <a href="../../author.html" rel="author">Adam Rowan</a> · Last updated 16 December 2026</p>
+<h2>Discovery, indexing and ranking are three different steps</h2>
+<p>A search engine has to find a URL, then decide to store it, then decide where it appears for a query. Those are separate steps and each can fail on its own. A page that is discovered but not indexed will never rank, no matter how good the content is. A page that is indexed but not selected for any query is a different problem entirely, and fixing it is about content and intent rather than technical configuration.</p>
+<p>Keeping the three apart stops most wild goose chases. Before changing anything, establish which step is failing: does the engine know the URL exists, has it stored the page, and does it appear for a query that the page is actually about.</p>
+
 <h2>A sitemap is a truthful inventory</h2>
-<p>A sitemap should contain canonical, useful pages that actually exist on the website. Add the exact public URLs, including the correct path and trailing slash. Do not include missing pages, placeholder routes or tracking URL variants. See <a href="../tools/sitemap-generator.html">XML Sitemap Generator</a> for creating XML from a controlled URL list.</p>
-<p>For example, if your site lives at <code>https://example.github.io/my-project/</code>, a tool page might live at <code>https://example.github.io/my-project/tools/example.html</code>. Listing <code>https://example.github.io/tools/example.html</code> would incorrectly point to the root website, not the project.</p>
+<p>A sitemap lists URLs you want crawled. The protocol at sitemaps.org defines the XML format, and the limits are concrete: one sitemap file may contain no more than 50,000 URLs and must be no larger than 50 MB (52,428,800 bytes) uncompressed. Larger sites split the list across several sitemap files and reference them from a sitemap index.</p>
+<p>What a sitemap does not do is guarantee indexing. It is a hint that these URLs exist and are worth fetching. Listing pages that return errors, redirect elsewhere or carry a noindex tag wastes crawl attention and can make the whole file less trusted, so keep it to canonical, working, indexable URLs and regenerate it when pages change. The <a href="../tools/sitemap-generator.html">Sitemap Generator</a> here produces the XML; the truth about which pages belong in it is yours to keep.</p>
+
 <h2>Robots.txt is read at the host root</h2>
-<p>The standard crawler file belongs at <code>https://host.example/robots.txt</code>, not at an arbitrary project subdirectory. For a GitHub Pages project below a user site's hostname, the project directory's own <code>robots.txt</code> is not the controlling crawler file. The user site's root <code>/robots.txt</code> controls crawling for paths under that hostname.</p>
-<p><strong>Important:</strong> An <code>Allow: /</code> rule does not force indexing; it simply does not block crawling. Use a <code>noindex</code> directive on a page that should not be indexed, rather than using a robots block and expecting the page to disappear from search.</p>
-<h2>Canonicals should reflect the real preferred URL</h2>
-<p>If the homepage is accessible at both <code>/my-project/</code> and <code>/my-project/index.html</code>, choose one canonical, usually the directory URL. Tool pages should normally point to their own real full public URL. Do not make all tool pages canonical to the homepage; that would tell search engines that the individual tools are not your preferred versions.</p>
-<h2>How to diagnose a real problem</h2><ol><li>Open the final published page in an incognito browser and inspect whether the core content is visible.</li><li>Use a browser developer console to check for missing CSS, JavaScript, fonts or data files.</li><li>Confirm that <code>noindex</code> is absent on pages you intend to publish.</li><li>Inspect the canonical and make sure the selected URL exists and is not a different tool.</li><li>Compare the XML sitemap against actual published pages.</li><li>Use Search Console's URL Inspection and Page indexing report to distinguish a technical block from a content-quality or discovery delay.</li></ol>
-<h2>Helpful official references</h2>
-<ul><li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Google: Build and submit a sitemap</a></li><li><a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" rel="noopener">Google: robots.txt specification</a></li><li><a href="https://support.google.com/webmasters/answer/9012289" rel="noopener">Google: URL Inspection tool</a></li><li><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">Google: canonical URL guidance</a></li></ul>
-<h2>Frequently asked questions</h2><h3>Does submitting a sitemap mean Google will index everything?</h3><p>No. Google chooses which discovered pages to crawl and index.</p><h3>Can a project-folder robots.txt change the root host crawler rules?</h3><p>No. Crawler rules are read from the hostname's root robots.txt.</p><h3>Should I submit hundreds of weak pages at once?</h3><p>Prioritize useful, functioning pages with original explanations and reliable navigation. Extra URLs do not compensate for low-value or duplicate content.</p></article><hr><p><a class="back" href="index.html">← More practical guides</a></p></main>
+<p>The Robots Exclusion Protocol, standardised as RFC 9309, is a set of rules a crawler reads before fetching. Two facts decide whether your file has any effect: it must be served at the root of the host, and the rules match on paths. A file placed in a subdirectory is not the robots.txt for the host, and a rule inside a disallowed directory cannot be read by a crawler that has been told not to go there.</p>
+<p>Robots.txt controls crawling, not indexing. A disallowed URL can still appear in results if other pages link to it, because the engine knows the URL exists even without fetching it. To keep a page out of the index, use a noindex directive on the page itself and let it be crawled. The <a href="../tools/robots-txt-generator.html">Robots.txt Generator</a> writes the file; check that the rules match the paths you actually have.</p>
+
+<h2>Canonicals should name the URL you want indexed</h2>
+<p>A canonical tag tells an engine which URL is the preferred version when the same content is reachable at several addresses, such as with and without a trailing slash, or with tracking parameters. It is a hint, not a command, and a canonical that points to a URL that does not exist or redirects is worse than none at all.</p>
+<p>The rule that keeps this simple: every page should have exactly one canonical, it should be absolute, it should return 200, and it should match the URL you would link to yourself. Pages that should not be indexed at all are better handled with noindex than with a canonical pointing somewhere else.</p>
+
+<h2>Social and structured data are separate signals</h2>
+<p>Open Graph tags, defined at ogp.me, control how a link looks when it is shared: title, description, image and type. They have no effect on search ranking. Structured data in JSON-LD describes the page to machines and can enable richer results, but it must describe what is actually on the page; markup that claims a rating or a price the page does not show is a policy problem, not a shortcut.</p>
+
+<h2>What each signal can and cannot do</h2>
+<table class="ref-table">
+<thead><tr><th>Signal</th><th>Where it lives</th><th>What it does</th><th>What it cannot do</th></tr></thead>
+<tbody>
+<tr><td>Sitemap</td><td>Any URL, usually declared in robots.txt</td><td>Tells crawlers which URLs exist</td><td>Force indexing</td></tr>
+<tr><td>Robots.txt</td><td>Host root only</td><td>Limits crawling by path</td><td>Remove a page from the index</td></tr>
+<tr><td>Canonical</td><td>On the page</td><td>Names the preferred URL for duplicate content</td><td>Override a redirect or a noindex</td></tr>
+<tr><td>Noindex</td><td>On the page, meta tag or header</td><td>Keeps a crawled page out of the index</td><td>Work if the page is never crawled</td></tr>
+<tr><td>Open Graph</td><td>On the page</td><td>Controls link previews when shared</td><td>Influence ranking</td></tr>
+</tbody></table>
+
+<h2>Worked example: a page that will not appear</h2>
+<ol>
+<li>Search for the exact title in quotation marks. If the page appears, it is indexed and the problem is elsewhere.</li>
+<li>If it does not, check whether the URL is in the sitemap and whether the sitemap is declared. Use <a href="../tools/sitemap-generator.html">Sitemap Generator</a> to rebuild it from the real page list.</li>
+<li>Fetch the URL and confirm it returns 200, not a redirect or a soft 404 page.</li>
+<li>Look for a noindex tag or header on the page. That alone explains most "discovered, not indexed" cases.</li>
+<li>Check robots.txt at the host root: a rule blocking the path stops crawling, and noindex can then never be seen.</li>
+<li>Confirm the canonical points to this URL and not to another page.</li>
+<li>Only then look at content: does the page answer a query that people actually type, better than the pages already ranking?</li>
+</ol>
+
+
+<h2>Redirects and chains</h2>
+<p>Every redirect costs a request and passes signals imperfectly. A single permanent redirect from an old URL to the current one is normal housekeeping; a chain of three or four redirects before the final page is a sign that URLs have been changed repeatedly without cleaning up. Point links and canonicals at the final destination, not at the first hop.</p>
+<p>Choose one hostname and one protocol and stay on it. Serving the same site at both <code>example.com</code> and <code>www.example.com</code> without a redirect creates two versions of every page and splits whatever signals the pages earn. The redirect belongs at the host level, so every path inherits it.</p>
+
+<h2>Internal links decide what gets found</h2>
+<p>Crawlers discover most pages by following links. A page that nothing links to is reachable only through the sitemap, and a page that is linked from nowhere relevant is unlikely to be treated as important. Descriptive link text helps, because it tells a reader and a crawler what the destination is about, and the anchor text is one of the few things you fully control.</p>
+<p>Practical rules: every page should have at least a few links from related pages, link to the destination rather than to a redirect, and avoid burying the only path to a page in a menu that appears on thousands of pages. A guide that links to the tools it discusses, and tools that link back to the guide, is the shape that works for both readers and crawlers.</p>
+
+<h2>Sources</h2>
+<ul class="ref-sources">
+<li><a href="https://www.sitemaps.org/protocol.html" rel="noopener">sitemaps.org: Sitemap protocol</a> — the XML format and the 50,000 URL / 50 MB per file limits.</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview" rel="noopener">Google Search Central: What is a sitemap</a> — how a sitemap is used and what it does not guarantee.</li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9309" rel="noopener">RFC 9309: Robots Exclusion Protocol</a> — the standardised robots.txt rules and host-root requirement.</li>
+<li><a href="https://ogp.me/" rel="noopener">The Open Graph protocol</a> — the tags that control link previews when a page is shared.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Does submitting a sitemap get my pages indexed?</h3>
+<p>No. It tells the engine the URLs exist and are worth fetching. Indexing still depends on the page being reachable, indexable and worth storing.</p>
+<h3>Can robots.txt hide a page from search results?</h3>
+<p>Not reliably. It blocks crawling, and a blocked URL can still be listed if it is linked from elsewhere. Use noindex on the page if you need it out of the index.</p>
+<h3>Do I need both a canonical and a noindex?</h3>
+<p>No. A page you want indexed gets a canonical pointing to itself. A page you do not want indexed gets noindex. Using both sends mixed signals.</p></article><hr><p><a class="back" href="index.html">← More practical guides</a></p></main>
 <footer><p>Free Tools Online · Browser-based tools with clear limitations.</p><nav aria-label="Site information" class="quality-footer-nav"><a href="../index.html">Home</a><a href="../guides/">Guides</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../../">Calculator hub</a></nav></footer><script src="../assets/js/fto-preview-inner.js"></script>
 </body></html>
